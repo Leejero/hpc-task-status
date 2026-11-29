@@ -1,33 +1,33 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-11-29T16:00:03+08:00",
+  "updated_at": "2026-11-29T18:00:03+08:00",
   "timezone": "Asia/Shanghai",
   "collector_status": "ok",
   "job_active": true,
   "total": 15,
   "counts": {
-    "success": 8,
+    "success": 10,
     "warning": 0,
     "failed": 0,
     "running": 1,
-    "pending": 6,
+    "pending": 4,
     "unknown": 0
   },
   "phase_counts": {
     "relax": {
-      "success": 9,
-      "warning": 0,
-      "failed": 0,
-      "running": 0,
-      "pending": 6,
-      "unknown": 0
-    },
-    "scf": {
-      "success": 8,
+      "success": 10,
       "warning": 0,
       "failed": 0,
       "running": 1,
-      "pending": 6,
+      "pending": 4,
+      "unknown": 0
+    },
+    "scf": {
+      "success": 10,
+      "warning": 0,
+      "failed": 0,
+      "running": 0,
+      "pending": 5,
       "unknown": 0
     }
   },
@@ -36,16 +36,46 @@
   ],
   "running_tasks": [
     {
-      "name": "s004/2.20",
+      "name": "s004/1.90",
       "group": "fb_pass_submit",
       "status": "running",
-      "phase": "scf",
-      "detail": "静态计算进行中"
+      "phase": "relax",
+      "detail": "弛豫计算进行中"
     }
   ],
   "issues": [],
   "recent_success": [],
   "phase_cards": [
+    {
+      "name": "s004/2.00",
+      "group": "fb_pass_submit",
+      "phase": "scf",
+      "status": "success",
+      "steps": 53,
+      "energy": -607.53292,
+      "detail": "自洽收敛",
+      "time": "2026-11-29T17:25:02+08:00"
+    },
+    {
+      "name": "s004/2.00",
+      "group": "fb_pass_submit",
+      "phase": "relax",
+      "status": "success",
+      "steps": 27,
+      "energy": -606.55735,
+      "detail": "结构优化收敛",
+      "time": "2026-11-29T17:03:15+08:00"
+    },
+    {
+      "name": "s004/2.20",
+      "group": "fb_pass_submit",
+      "phase": "scf",
+      "status": "success",
+      "steps": 56,
+      "energy": -607.59534,
+      "detail": "自洽收敛",
+      "time": "2026-11-29T16:20:02+08:00"
+    },
     {
       "name": "s004/2.20",
       "group": "fb_pass_submit",
