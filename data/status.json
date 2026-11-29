@@ -1,33 +1,33 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-11-29T08:00:03+08:00",
+  "updated_at": "2026-11-29T10:00:04+08:00",
   "timezone": "Asia/Shanghai",
   "collector_status": "ok",
   "job_active": true,
   "total": 15,
   "counts": {
-    "success": 11,
+    "success": 13,
     "warning": 0,
     "failed": 0,
     "running": 1,
-    "pending": 3,
+    "pending": 1,
     "unknown": 0
   },
   "phase_counts": {
     "relax": {
-      "success": 11,
-      "warning": 0,
-      "failed": 0,
-      "running": 1,
-      "pending": 3,
-      "unknown": 0
-    },
-    "scf": {
-      "success": 11,
+      "success": 14,
       "warning": 0,
       "failed": 0,
       "running": 0,
-      "pending": 4,
+      "pending": 1,
+      "unknown": 0
+    },
+    "scf": {
+      "success": 13,
+      "warning": 0,
+      "failed": 0,
+      "running": 1,
+      "pending": 1,
       "unknown": 0
     }
   },
@@ -36,16 +36,66 @@
   ],
   "running_tasks": [
     {
-      "name": "s002/1.80",
+      "name": "s002/1.60",
       "group": "fb_pass_submit",
       "status": "running",
-      "phase": "relax",
-      "detail": "弛豫计算进行中"
+      "phase": "scf",
+      "detail": "静态计算进行中"
     }
   ],
   "issues": [],
   "recent_success": [],
   "phase_cards": [
+    {
+      "name": "s002/1.60",
+      "group": "fb_pass_submit",
+      "phase": "relax",
+      "status": "success",
+      "steps": 27,
+      "energy": -606.24088,
+      "detail": "结构优化收敛",
+      "time": "2026-11-29T09:54:53+08:00"
+    },
+    {
+      "name": "s002/1.70",
+      "group": "fb_pass_submit",
+      "phase": "scf",
+      "status": "success",
+      "steps": 62,
+      "energy": -607.29886,
+      "detail": "自洽收敛",
+      "time": "2026-11-29T09:06:45+08:00"
+    },
+    {
+      "name": "s002/1.70",
+      "group": "fb_pass_submit",
+      "phase": "relax",
+      "status": "success",
+      "steps": 7,
+      "energy": -606.32708,
+      "detail": "结构优化收敛",
+      "time": "2026-11-29T08:43:37+08:00"
+    },
+    {
+      "name": "s002/1.80",
+      "group": "fb_pass_submit",
+      "phase": "scf",
+      "status": "success",
+      "steps": 52,
+      "energy": -607.38663,
+      "detail": "自洽收敛",
+      "time": "2026-11-29T08:29:29+08:00"
+    },
+    {
+      "name": "s002/1.80",
+      "group": "fb_pass_submit",
+      "phase": "relax",
+      "status": "success",
+      "steps": 27,
+      "energy": -606.42238,
+      "detail": "结构优化收敛",
+      "time": "2026-11-29T08:08:48+08:00"
+    },
     {
       "name": "s002/1.90",
       "group": "fb_pass_submit",
