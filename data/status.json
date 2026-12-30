@@ -1,79 +1,60 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-30T18:00:08+08:00",
+  "updated_at": "2026-12-30T20:00:08+08:00",
   "timezone": "Asia/Shanghai",
   "collector_status": "ok",
   "job_active": true,
   "total": 182,
   "counts": {
-    "success": 77,
+    "success": 78,
     "warning": 0,
     "failed": 0,
     "running": 1,
-    "pending": 104,
+    "pending": 103,
     "unknown": 0
   },
   "phase_counts": {
     "relax": {
-      "success": 77,
-      "warning": 0,
-      "failed": 0,
-      "running": 1,
-      "pending": 104,
-      "unknown": 0
-    },
-    "scf": {
-      "success": 77,
+      "success": 79,
       "warning": 0,
       "failed": 0,
       "running": 0,
-      "pending": 105,
+      "pending": 103,
+      "unknown": 0
+    },
+    "scf": {
+      "success": 78,
+      "warning": 0,
+      "failed": 0,
+      "running": 1,
+      "pending": 103,
       "unknown": 0
     }
   },
   "scope": [
-    "slide-002"
+    "slide-004"
   ],
   "running_tasks": [
     {
-      "name": "slide-002/2.40",
+      "name": "slide-004/2.20",
       "group": "3C",
       "status": "running",
-      "phase": "relax",
-      "detail": "弛豫计算进行中"
+      "phase": "scf",
+      "detail": "静态计算进行中"
     }
   ],
   "issues": [],
-  "recent_success": [
-    {
-      "name": "slide-002/2.20",
-      "group": "3C",
-      "status": "success",
-      "phase": "scf",
-      "detail": "计算成功",
-      "time": "2026-12-30T16:54:29+08:00"
-    }
-  ],
+  "recent_success": [],
   "phase_cards": [
     {
-      "name": "slide-002/2.20",
-      "group": "3C",
-      "phase": "scf",
-      "status": "success",
-      "steps": 43,
-      "energy": -589.74815,
-      "detail": "自洽收敛",
-      "time": "2026-12-30T16:54:29+08:00"
-    },
-    {
-      "name": "slide-002/2.20",
+      "name": "slide-004/2.20",
       "group": "3C",
       "phase": "relax",
       "status": "success",
-      "steps": 34,
-      "energy": -588.76997,
+      "steps": 36,
+      "energy": -588.5889,
       "detail": "结构优化收敛",
-      "time": "2026-12-30T16:35:35+08:00"
+      "time": "2026-12-30T19:40:42+08:00"
     }
   ]
 }
