@@ -1,40 +1,48 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-30T10:00:03+08:00",
+  "updated_at": "2026-12-30T12:00:09+08:00",
   "timezone": "Asia/Shanghai",
   "collector_status": "ok",
-  "job_active": false,
-  "total": 15,
+  "job_active": true,
+  "total": 182,
   "counts": {
-    "success": 15,
+    "success": 82,
     "warning": 0,
     "failed": 0,
-    "running": 0,
-    "pending": 0,
+    "running": 1,
+    "pending": 99,
     "unknown": 0
   },
   "phase_counts": {
     "relax": {
-      "success": 15,
+      "success": 82,
       "warning": 0,
       "failed": 0,
-      "running": 0,
-      "pending": 0,
+      "running": 1,
+      "pending": 99,
       "unknown": 0
     },
     "scf": {
-      "success": 15,
+      "success": 82,
       "warning": 0,
       "failed": 0,
       "running": 0,
-      "pending": 0,
+      "pending": 100,
       "unknown": 0
     }
   },
   "scope": [
-    "s010"
+    "slide-010"
   ],
-  "running_tasks": [],
+  "running_tasks": [
+    {
+      "name": "slide-010/2.20",
+      "group": "2H",
+      "status": "running",
+      "phase": "relax",
+      "detail": "弛豫计算进行中"
+    }
+  ],
   "issues": [],
   "recent_success": [],
   "phase_cards": []
