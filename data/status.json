@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-31T20:00:08+08:00",
+  "updated_at": "2027-01-01T08:00:08+08:00",
   "timezone": "Asia/Shanghai",
   "collector_status": "ok",
   "job_active": false,
@@ -36,64 +36,6 @@
   ],
   "running_tasks": [],
   "issues": [],
-  "recent_success": [
-    {
-      "name": "slide-010/2.40",
-      "group": "3C",
-      "status": "success",
-      "phase": "scf",
-      "detail": "计算成功",
-      "time": "2026-12-31T05:51:36+08:00"
-    },
-    {
-      "name": "slide-010/2.20",
-      "group": "3C",
-      "status": "success",
-      "phase": "scf",
-      "detail": "计算成功",
-      "time": "2026-12-31T03:06:08+08:00"
-    }
-  ],
-  "phase_cards": [
-    {
-      "name": "slide-010/2.40",
-      "group": "3C",
-      "phase": "scf",
-      "status": "success",
-      "steps": 43,
-      "energy": -589.45561,
-      "detail": "自洽收敛",
-      "time": "2026-12-31T05:51:36+08:00"
-    },
-    {
-      "name": "slide-010/2.40",
-      "group": "3C",
-      "phase": "relax",
-      "status": "success",
-      "steps": 122,
-      "energy": -588.47701,
-      "detail": "结构优化收敛",
-      "time": "2026-12-31T05:32:46+08:00"
-    },
-    {
-      "name": "slide-010/2.20",
-      "group": "3C",
-      "phase": "scf",
-      "status": "success",
-      "steps": 43,
-      "energy": -589.65062,
-      "detail": "自洽收敛",
-      "time": "2026-12-31T03:06:08+08:00"
-    },
-    {
-      "name": "slide-010/2.20",
-      "group": "3C",
-      "phase": "relax",
-      "status": "success",
-      "steps": 50,
-      "energy": -588.67529,
-      "detail": "结构优化收敛",
-      "time": "2026-12-31T02:47:11+08:00"
-    }
-  ]
+  "recent_success": [],
+  "phase_cards": []
 }
